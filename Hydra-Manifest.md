@@ -23,7 +23,7 @@ There are two types of names:  names of manifests and names of application data 
 
 Manifest(s) represent the data itself, so they have the following naming:
 
-    /file/name/42=manifest/ver=XX/segment=ZZ
+    /file/name/ver=XX/42=manifest/segment=ZZ
 
 Where
 
@@ -146,7 +146,7 @@ Data
           .NcId = 1
           .NcSchema
             .SegmentedSchema
-              .Name = /file
+              .Name = /file/ver=1
       .HashGroup
         .GroupData
           .NcId = 0
