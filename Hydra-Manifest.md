@@ -108,7 +108,7 @@ For simplicity, restrict each individual manifest to include no more than two po
 The following manifest tree will be created:
 
 ```
-- `/file/ver=1//32=manifestseg=0`
+- `/file/ver=1/32=manifestseg=0`
    |
    |- `/file/ver=1/32=manifest/seg=1(/sha256digest=f1..ff)`
    |   |
