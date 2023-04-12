@@ -108,22 +108,22 @@ For simplicity, restrict each individual manifest to include no more than two po
 The following manifest tree will be created:
 
 ```
-- `/file/32=manifest/ver=1/seg=0`
+- `/file/ver=1//32=manifestseg=0`
    |
-   |- `/file/32=manifest/ver=1/seg=1(/sha256digest=f1..ff)`
+   |- `/file/ver=1/32=manifest/seg=1(/sha256digest=f1..ff)`
    |   |
-   |   |- `/file/32=manifest/ver=1/seg=3(/sha256digest=f3..ff)`
+   |   |- `/file/ver=1/32=manifest/seg=3(/sha256digest=f3..ff)`
    |   |
-   |   |- `/file/32=manifest/ver=1/seg=4(/sha256digest=f4..ff)`
+   |   |- `/file/ver=1/32=manifest/seg=4(/sha256digest=f4..ff)`
    |
-   |- `/file/32=manifest/ver=1/seg=2(/sha256digest=f2..ff)`
+   |- `/file/ver=1/32=manifest/seg=2(/sha256digest=f2..ff)`
        |
-       |- `/file/32=manifest/ver=1/seg=5(/sha256digest=f5..ff)`
+       |- `/file/ver=1/32=manifest/seg=5(/sha256digest=f5..ff)`
        |
-       |- `/file/32=manifest/ver=1/seg=6(/sha256digest=f6..ff)`
+       |- `/file/ver=1/32=manifest/seg=6(/sha256digest=f6..ff)`
 ```
 
-HRM `/file/32=manifest/ver=1/seg=0` is the root manifest that signed/encrypted and is the starting point to retrieve the referenced file.
+HRM `/file/ver=1/32=manifest/seg=0` is the root manifest that signed/encrypted and is the starting point to retrieve the referenced file.
 
 An example of the root manifest content:
 
@@ -131,7 +131,7 @@ An example of the root manifest content:
 
 ```
 Data
-  .Name = /file/32=manifest/ver=1/seg=0
+  .Name = /file/ver=1/32=manifest/seg=0
   .MetaInfo
     .ContentType = 1024
   .Content
@@ -141,7 +141,7 @@ Data
           .NcId = 0
           .NcSchema
             .SegmentedSchema
-              .Name = /file/32=manifest/ver=1
+              .Name = /file/ver=1/32=manifest
         .NcDef
           .NcId = 1
           .NcSchema
@@ -163,7 +163,7 @@ Data
 
 ```
 Data
-  .Name = /file/32=manifest/ver=1/seg=1(/sha256digest=f1..ff)
+  .Name = /file/ver=1/32=manifest/seg=1(/sha256digest=f1..ff)
   .MetaInfo
     .ContentType = 1024
   .Content
@@ -184,7 +184,7 @@ Data
 
 ```
 Data
-  .Name = /file/32=manifest/ver=1/seg=3(/sha256digest=f3..ff)
+  .Name = /file/ver=1/32=manifest/seg=3(/sha256digest=f3..ff)
   .MetaInfo
     .ContentType = 1024
   .Content
@@ -205,7 +205,7 @@ Data
 
 ```
 Data
-  .Name = /file/32=manifest/ver=1/seg=0
+  .Name = /file/ver=1/32=manifest/seg=0
   .MetaInfo
     .ContentType = 1024
   .Content
@@ -216,12 +216,12 @@ Data
           .NcId = 0
           .NcSchema
             .SegmentedSchema
-              .Name = /file/32=manifest/ver=1
+              .Name = /file/ver=1/32=manifest
         .NcDef
           .NcId = 1
           .NcSchema
             .SegmentedSchema
-              .Name = /file
+              .Name = /file/ver=1
       .HashGroup
         .GroupData
           .NcId = 0
@@ -242,7 +242,7 @@ Data
 
 ```
 Data
-  .Name = /file/32=manifest/ver=1/seg=1(/sha256digest=f1..ff)
+  .Name = /file/ver=1/32=manifest/seg=1(/sha256digest=f1..ff)
   .MetaInfo
     .ContentType = 1024
   .Content
@@ -270,7 +270,7 @@ Data
 
 ```
 Data
-  .Name = /file/32=manifest/ver=1/seg=3(/sha256digest=f3..ff)
+  .Name = /file/ver=1/32=manifest/seg=3(/sha256digest=f3..ff)
   .MetaInfo
     .ContentType = 1024
   .Content
